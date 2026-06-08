@@ -1,0 +1,1 @@
+import{j as e}from"./index-DRpd46AA.js";const n=({reset:r})=>e.jsx("div",{className:"min-h-screen grid place-items-center px-6 text-center",children:e.jsxs("div",{children:[e.jsx("h1",{className:"text-2xl font-semibold mb-4",children:"Сталася помилка"}),e.jsx("button",{onClick:r,className:"text-primary underline",children:"Спробувати ще раз"})]})});export{n as errorComponent};
